@@ -1,0 +1,619 @@
+{
+  "账号数据表": [
+    {
+      "name": "作品标题",
+      "type": "text"
+    },
+    {
+      "name": "作品ID",
+      "type": "text"
+    },
+    {
+      "name": "发布时间",
+      "type": "datetime",
+      "style": {
+        "format": "yyyy-MM-dd HH:mm"
+      }
+    },
+    {
+      "name": "发布文案",
+      "type": "text"
+    },
+    {
+      "name": "短说明",
+      "type": "text"
+    },
+    {
+      "name": "作品文本",
+      "type": "text"
+    },
+    {
+      "name": "点赞",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 0,
+        "percentage": false,
+        "thousands_separator": true
+      }
+    },
+    {
+      "name": "收藏",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 0,
+        "percentage": false,
+        "thousands_separator": true
+      }
+    },
+    {
+      "name": "评论",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 0,
+        "percentage": false,
+        "thousands_separator": true
+      }
+    },
+    {
+      "name": "分享",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 0,
+        "percentage": false,
+        "thousands_separator": true
+      }
+    },
+    {
+      "name": "互动合计",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 0,
+        "percentage": false,
+        "thousands_separator": true
+      }
+    },
+    {
+      "name": "点赞占互动比",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 2,
+        "percentage": true,
+        "thousands_separator": false
+      }
+    },
+    {
+      "name": "收藏占互动比",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 2,
+        "percentage": true,
+        "thousands_separator": false
+      }
+    },
+    {
+      "name": "评论占互动比",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 2,
+        "percentage": true,
+        "thousands_separator": false
+      }
+    },
+    {
+      "name": "分享占互动比",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 2,
+        "percentage": true,
+        "thousands_separator": false
+      }
+    },
+    {
+      "name": "最后同步",
+      "type": "datetime",
+      "style": {
+        "format": "yyyy-MM-dd HH:mm"
+      }
+    }
+  ],
+  "账号每日快照": [
+    {
+      "name": "快照日键",
+      "type": "text"
+    },
+    {
+      "name": "快照日期",
+      "type": "datetime",
+      "style": {
+        "format": "yyyy-MM-dd"
+      }
+    },
+    {
+      "name": "采集时间",
+      "type": "datetime",
+      "style": {
+        "format": "yyyy-MM-dd HH:mm"
+      }
+    },
+    {
+      "name": "作品数",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 0,
+        "percentage": false,
+        "thousands_separator": true
+      }
+    },
+    {
+      "name": "粉丝总数",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 0,
+        "percentage": false,
+        "thousands_separator": true
+      }
+    },
+    {
+      "name": "累计播放量",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 0,
+        "percentage": false,
+        "thousands_separator": true
+      }
+    },
+    {
+      "name": "累计点赞",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 0,
+        "percentage": false,
+        "thousands_separator": true
+      }
+    },
+    {
+      "name": "累计收藏",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 0,
+        "percentage": false,
+        "thousands_separator": true
+      }
+    },
+    {
+      "name": "累计评论",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 0,
+        "percentage": false,
+        "thousands_separator": true
+      }
+    },
+    {
+      "name": "累计分享",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 0,
+        "percentage": false,
+        "thousands_separator": true
+      }
+    },
+    {
+      "name": "变化归属日期",
+      "type": "datetime",
+      "style": {
+        "format": "yyyy-MM-dd"
+      }
+    },
+    {
+      "name": "净增粉丝",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 0,
+        "percentage": false,
+        "thousands_separator": true
+      }
+    },
+    {
+      "name": "净增播放量",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 0,
+        "percentage": false,
+        "thousands_separator": true
+      }
+    },
+    {
+      "name": "净增点赞",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 0,
+        "percentage": false,
+        "thousands_separator": true
+      }
+    },
+    {
+      "name": "净增收藏",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 0,
+        "percentage": false,
+        "thousands_separator": true
+      }
+    },
+    {
+      "name": "净增评论",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 0,
+        "percentage": false,
+        "thousands_separator": true
+      }
+    },
+    {
+      "name": "净增分享",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 0,
+        "percentage": false,
+        "thousands_separator": true
+      }
+    },
+    {
+      "name": "最新快照",
+      "type": "checkbox"
+    },
+    {
+      "name": "有相邻快照",
+      "type": "checkbox"
+    },
+    {
+      "name": "统计口径",
+      "type": "text"
+    },
+    {
+      "name": "接口状态",
+      "type": "text"
+    },
+    {
+      "name": "平台当日播放量",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 0,
+        "percentage": false,
+        "thousands_separator": true
+      }
+    },
+    {
+      "name": "平台当日净增粉丝",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 0,
+        "percentage": false,
+        "thousands_separator": true
+      }
+    },
+    {
+      "name": "平台粉丝总数",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 0,
+        "percentage": false,
+        "thousands_separator": true
+      }
+    },
+    {
+      "name": "平台日报来源",
+      "type": "text"
+    },
+    {
+      "name": "采集区间（北京时间）",
+      "type": "text"
+    },
+    {
+      "name": "区间点赞变化",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 0,
+        "percentage": false,
+        "thousands_separator": true
+      }
+    },
+    {
+      "name": "区间收藏变化",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 0,
+        "percentage": false,
+        "thousands_separator": true
+      }
+    },
+    {
+      "name": "区间评论变化",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 0,
+        "percentage": false,
+        "thousands_separator": true
+      }
+    },
+    {
+      "name": "区间分享变化",
+      "type": "number",
+      "style": {
+        "type": "plain",
+        "precision": 0,
+        "percentage": false,
+        "thousands_separator": true
+      }
+    }
+  ],
+  "选题表": [
+    {
+      "name": "标题",
+      "type": "text"
+    },
+    {
+      "name": "优先级",
+      "type": "select",
+      "multiple": false,
+      "description": "P1：有时效、能实测且贴合受众；P2：有价值但不急或仍需验证可用性；P3：留待观察。",
+      "options": [
+        {
+          "name": "P1 优先拍",
+          "hue": "Red"
+        },
+        {
+          "name": "P2 候选",
+          "hue": "Blue"
+        },
+        {
+          "name": "P3 观察",
+          "hue": "Gray"
+        }
+      ]
+    },
+    {
+      "name": "分类",
+      "type": "select",
+      "multiple": false,
+      "options": [
+        {
+          "name": "AI 教程"
+        },
+        {
+          "name": "AI 新闻"
+        },
+        {
+          "name": "AI 工具"
+        },
+        {
+          "name": "AI 模型"
+        }
+      ]
+    },
+    {
+      "name": "推荐理由",
+      "type": "text"
+    },
+    {
+      "name": "内容摘要",
+      "type": "text"
+    },
+    {
+      "name": "拍摄切入点",
+      "type": "text"
+    },
+    {
+      "name": "来源链接",
+      "type": "text",
+      "style": {
+        "type": "url"
+      }
+    },
+    {
+      "name": "来源名称",
+      "type": "text"
+    },
+    {
+      "name": "来源发布日期",
+      "type": "datetime",
+      "style": {
+        "format": "yyyy-MM-dd"
+      }
+    },
+    {
+      "name": "收录日期",
+      "type": "datetime",
+      "style": {
+        "format": "yyyy-MM-dd"
+      }
+    },
+    {
+      "name": "审批状态",
+      "type": "select",
+      "multiple": false,
+      "options": [
+        {
+          "name": "待审批"
+        },
+        {
+          "name": "审批通过"
+        },
+        {
+          "name": "暂缓"
+        },
+        {
+          "name": "不做"
+        }
+      ],
+      "default_value": [
+        "待审批"
+      ]
+    },
+    {
+      "name": "审批按钮",
+      "type": "button",
+      "button_config": {
+        "title": "审批通过"
+      }
+    },
+    {
+      "name": "已进入创作",
+      "type": "checkbox"
+    },
+    {
+      "name": "选题去重键",
+      "type": "text"
+    }
+  ],
+  "内容创作表": [
+    {
+      "name": "标题",
+      "type": "text"
+    },
+    {
+      "name": "分类",
+      "type": "select",
+      "multiple": false,
+      "options": [
+        {
+          "name": "AI 教程"
+        },
+        {
+          "name": "AI 新闻"
+        },
+        {
+          "name": "AI 工具"
+        },
+        {
+          "name": "AI 模型"
+        }
+      ]
+    },
+    {
+      "name": "创作状态",
+      "type": "select",
+      "multiple": false,
+      "options": [
+        {
+          "name": "待写稿"
+        },
+        {
+          "name": "写稿中"
+        },
+        {
+          "name": "待审稿"
+        },
+        {
+          "name": "待拍摄"
+        },
+        {
+          "name": "拍摄中"
+        },
+        {
+          "name": "剪辑中"
+        },
+        {
+          "name": "待发布"
+        },
+        {
+          "name": "已发布"
+        },
+        {
+          "name": "暂停"
+        }
+      ],
+      "default_value": [
+        "待写稿"
+      ]
+    },
+    {
+      "name": "入库日期",
+      "type": "created_at",
+      "style": {
+        "format": "yyyy-MM-dd HH:mm"
+      }
+    },
+    {
+      "name": "计划发布日期",
+      "type": "datetime",
+      "style": {
+        "format": "yyyy-MM-dd"
+      }
+    },
+    {
+      "name": "实际发布时间",
+      "type": "datetime",
+      "style": {
+        "format": "yyyy-MM-dd HH:mm"
+      }
+    },
+    {
+      "name": "创作简报",
+      "type": "text"
+    },
+    {
+      "name": "口播稿",
+      "type": "text"
+    },
+    {
+      "name": "发布文案",
+      "type": "text"
+    },
+    {
+      "name": "参考资料",
+      "type": "text",
+      "style": {
+        "type": "url"
+      }
+    },
+    {
+      "name": "抖音作品链接",
+      "type": "text",
+      "style": {
+        "type": "url"
+      }
+    },
+    {
+      "name": "抖音作品ID",
+      "type": "text"
+    },
+    {
+      "name": "来源选题记录ID",
+      "type": "text"
+    },
+    {
+      "name": "备注",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+[
+  {
+    "id": "topic_trigger",
+    "type": "ButtonTrigger",
+    "title": "点击审批通过",
+    "data": {
+      "button_type": "buttonField",
+      "table_name": "选题表"
+    },
+    "next": "find_existing"
+  },
+  {
+    "id": "find_existing",
+    "type": "FindRecordAction",
+    "title": "按来源记录 ID 查重",
+    "data": {
+      "table_name": "内容创作表",
+      "field_names": [
+        "来源选题记录ID"
+      ],
+      "should_proceed_when_no_results": true,
+      "filter_info": {
+        "conjunction": "and",
+        "conditions": [
+          {
+            "field_name": "来源选题记录ID",
+            "operator": "is",
+            "value": [
+              {
+                "value_type": "ref",
+                "value": "$.topic_trigger.recordId"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "next": "only_once"
+  },
+  {
+    "id": "only_once",
+    "type": "IfElseBranch",
+    "title": "没有创作记录才新建",
+    "data": {
+      "condition": {
+        "conjunction": "or",
+        "conditions": [
+          {
+            "conjunction": "and",
+            "conditions": [
+              {
+                "left_value": {
+                  "value_type": "ref",
+                  "value": "$.find_existing.recordNum"
+                },
+                "operator": "is",
+                "right_value": [
+                  {
+                    "value_type": "number",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "next": null,
+    "children": {
+      "links": [
+        {
+          "kind": "if_true",
+          "to": "create_draft"
+        },
+        {
+          "kind": "if_false",
+          "to": "mark_existing"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mark_existing",
+    "type": "SetRecordAction",
+    "title": "已有创作记录，补齐选题状态",
+    "data": {
+      "table_name": "选题表",
+      "ref_info": {
+        "step_id": "topic_trigger"
+      },
+      "field_values": [
+        {
+          "field_name": "审批状态",
+          "value": [
+            {
+              "value_type": "option",
+              "value": {
+                "name": "审批通过"
+              }
+            }
+          ]
+        },
+        {
+          "field_name": "已进入创作",
+          "value": [
+            {
+              "value_type": "boolean",
+              "value": true
+            }
+          ]
+        }
+      ]
+    },
+    "next": null
+  },
+  {
+    "id": "create_draft",
+    "type": "AddRecordAction",
+    "title": "添加待写稿记录",
+    "data": {
+      "table_name": "内容创作表",
+      "field_values": [
+        {
+          "field_name": "标题",
+          "value": [
+            {
+              "value_type": "ref",
+              "value": "$.topic_trigger.__FIELD_1__"
+            }
+          ]
+        },
+        {
+          "field_name": "分类",
+          "value": [
+            {
+              "value_type": "ref",
+              "value": "$.topic_trigger.__FIELD_2__"
+            }
+          ]
+        },
+        {
+          "field_name": "创作简报",
+          "value": [
+            {
+              "value_type": "ref",
+              "value": "$.topic_trigger.__FIELD_3__"
+            }
+          ]
+        },
+        {
+          "field_name": "参考资料",
+          "value": [
+            {
+              "value_type": "link",
+              "value": {
+                "text": [
+                  {
+                    "value_type": "text",
+                    "value": "查看选题来源"
+                  }
+                ],
+                "link": [
+                  {
+                    "value_type": "ref",
+                    "value": "$.topic_trigger.__FIELD_4__.link"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "field_name": "创作状态",
+          "value": [
+            {
+              "value_type": "option",
+              "value": {
+                "name": "待写稿"
+              }
+            }
+          ]
+        },
+        {
+          "field_name": "来源选题记录ID",
+          "value": [
+            {
+              "value_type": "ref",
+              "value": "$.topic_trigger.recordId"
+            }
+          ]
+        }
+      ]
+    },
+    "next": "mark_transferred"
+  },
+  {
+    "id": "mark_transferred",
+    "type": "SetRecordAction",
+    "title": "标记选题已进入创作",
+    "data": {
+      "table_name": "选题表",
+      "ref_info": {
+        "step_id": "topic_trigger"
+      },
+      "field_values": [
+        {
+          "field_name": "审批状态",
+          "value": [
+            {
+              "value_type": "option",
+              "value": {
+                "name": "审批通过"
+              }
+            }
+          ]
+        },
+        {
+          "field_name": "已进入创作",
+          "value": [
+            {
+              "value_type": "boolean",
+              "value": true
+            }
+          ]
+        }
+      ]
+    },
+    "next": null
+  }
+]

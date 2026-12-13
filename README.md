@@ -18,7 +18,7 @@
 
 打开支持 Agent Skills 的工具，把下面这一句发给它即可：
 
-> 帮我安装「自媒体工作台」Skill：https://github.com/YT-smart/creator-workbench.git，然后告诉我如何使用
+> 帮我安装「自媒体工作台」Skill：https://github.com/YT-smart/creator-workbench.git ，然后告诉我如何使用
 
 安装完成后，使用 `/creator-ops-setup`，或告诉 Agent「用自媒体工作台给我搭一个飞书内容运营中心」。如果当前对话没有发现新 Skill，重新加载 Skill 或打开一个新会话。
 
